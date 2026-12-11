@@ -1,0 +1,5 @@
+(1, 'John', 'New York')
+(2, 'Alice', 'Los Angeles')
+(3, 'Bob', 'Chicago')
+(4, 'Eve', 'San Francisco')
+(5, 'Charlie', 'Houston')

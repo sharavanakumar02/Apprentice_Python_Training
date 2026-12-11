@@ -1,0 +1,21 @@
+"""
+if(condition):
+True block
+elif(condition):
+   True block
+elif(condition):
+   True block
+else:
+   False block
+   """
+if(True):
+   print("True block-1")
+   print("True block-2")
+   print("True block-3")
+print("Next Section")
+if(None):
+   print("True block")
+else:
+   print("False block")
+
+

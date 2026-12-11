@@ -1,0 +1,15 @@
+Cognizant 
+ tested :router,switch products 
+ Amount: 2000 
+ Result: success 
+ Time: Thu Dec 10 14:22:40 2026
+HCL 
+ tested :hub products 
+ Amount: 1500 
+ Result: success  
+ Time: Thu Dec 10 14:22:40 2026
+TCS 
+ tested :firewall products 
+ Amount: 3000 
+ Result: failure 
+ Time: Thu Dec 10 14:22:40 2026

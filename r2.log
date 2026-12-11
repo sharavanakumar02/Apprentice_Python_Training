@@ -1,0 +1,6 @@
+app=flask-CRM
+version=1.0
+port=5001
+debugMode=True
+status=activethis is sample data
+sharavanakumar

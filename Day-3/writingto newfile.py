@@ -1,0 +1,6 @@
+fobj=open("r1.log","r")
+data=fobj.read()
+wobj=open("r2.log","a")
+wobj.write(data)
+fobj.close()
+wobj.close()
