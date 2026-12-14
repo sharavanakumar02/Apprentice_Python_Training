@@ -1,7 +1,7 @@
 ========================================================================
 EMPLOYEE ONBOARDING — PROCESSING SUMMARY
 ========================================================================
-Generated on     : 14 December 2026 12:17:34
+Generated on     : 14 December 2026 14:16:17
 Input file       : c:\Users\Admin\Documents\training\Day-6\Python_project-main\EmployeeOnboardingProcessor\supporting_files\employees.csv
 Log file         : c:\Users\Admin\Documents\training\Day-6\Python_project-main\EmployeeOnboardingProcessor\logs\onboarding.log
 Total records    : 12
